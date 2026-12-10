@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Local runtime state and fetched content must never be committed.
+.cache/
+device.json
+*.local.json
+output/
+downloads/
